@@ -1,0 +1,15 @@
+.ProseMirror {
+  /* outline: 2px solid; amber-500 */
+  border-radius: 0.25rem;
+  border-style: var(--tw-border-style);
+  border-color: var(--color-slate-300);
+  border-width: 1px;
+  padding-left: calc(var(--spacing) * 2);
+  padding-block: calc(var(--spacing) * 2);
+  min-height: 4em;
+  
+}
+.ProseMirror:focus {
+  outline: 2px solid; /* amber-500 */
+  outline-color: var(--color-blue-300);
+}
